@@ -1,3 +1,5 @@
+![](https://www.sierraclub.org/sites/www.sierraclub.org/files/sierra/articles/big/e-cig-ArminStautBerlin.jpg)
+
 You’ve probably heard a lot about vaping over the past few years. It’s a hobby that thousands of people of all ages enjoy. There’s been a ton of vape bars pop up at various locations across the world to help vapers enjoy their experience and meet people who share the same enjoyment.  It’s a safer alternative to cigarette smoking, but that’s only one of the many benefits that vapers enjoy. But, is vaping something that you should try? Not every trend is right for every person, after all.
 
 **Is Vaping Right For You?**
