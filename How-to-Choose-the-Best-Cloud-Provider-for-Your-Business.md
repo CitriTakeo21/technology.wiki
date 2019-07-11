@@ -2,7 +2,7 @@
 
 It’s time to invest in a cloud provider for your business, and you’re trying to sort out all of the information that is being thrown at you about it. How can you be sure that you’ve got everything that you need in order to stay ahead of problems, and how much will it cost? 
 
-Companies like Total Uptime do a lot of work when it comes to helping businesses like yours with their cloud services. What should you be looking for during your search? Here are a few tips. 
+Companies like [Total Uptime](https://totaluptime.com) do a lot of work when it comes to helping businesses like yours with their cloud services. What should you be looking for during your search? Here are a few tips. 
 
 **It is Secure and Reliable?**
 
